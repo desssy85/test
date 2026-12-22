@@ -56,8 +56,8 @@ button {
   padding: 0.7rem;
   font-size: 1rem;
   font-weight: 600;
-  color: #fff;
-  background: #2e7d32;
+  color: #222;
+  background: #fdd835;
   border: none;
   border-radius: 12px;
   cursor: pointer;
@@ -65,7 +65,7 @@ button {
 }
 
 button:hover {
-  background: #1b5e20;
+  background: #fbc02d;
 }
 
 .result {
